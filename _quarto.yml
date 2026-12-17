@@ -1,0 +1,76 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "BioC2027"
+  open-graph: true
+  favicon: images/logos/BioconductorSticker1.png
+  image: images/logos/BioconductorSticker1.png
+  site-url: https://bioc2027.bioconductor.org/
+  description: "Bioconductor Conference 2027, June 14-16, 2027, Boston, MA"
+  navbar:
+    toggle-position: right
+    logo: images/logos/bioconductor.svg
+    logo-alt: "BioC2027"
+    title: false
+    collapse-below: lg
+    right:
+      - href: pages/schedule.qmd
+      - href: pages/speakers.qmd
+      - href: pages/partners.qmd
+      - text: About
+        menu:
+          - href: pages/travel-information.qmd
+          - href: pages/about-boston.qmd
+          - href: pages/organizers.qmd
+          - href: pages/submissions.qmd
+          - href: pages/registration.qmd
+          - href: pages/pre-conference.qmd
+          - href: pages/sticker-contest.qmd
+          - href: pages/hexwall.qmd
+          - href: pages/past-events.qmd
+          - href: pages/code-of-conduct.qmd
+  page-footer:
+    left: |
+      [![](/images/logos/bioconductor.svg){fig-alt="Bioconductor" height=35px}](https://bioconductor.org){target="_blank"}
+    center: |
+      Copyright &copy; 2027 Bioconductor
+      <br>[workshop@bioconductor.org](mailto:workshop@bioconductor.org)
+      <br>[Code of Conduct](https://bioconductor.org/about/code-of-conduct/)
+    right:
+      - href: https://github.com/Bioconductor/BioC2027
+        icon: github
+        aria-label: GitHub
+      - href: https://bsky.app/profile/bioconductor.bsky.social
+        text: |
+          [![](/images/logos/bluesky.png){fig-alt="Bluesky" height=15px}
+          ](https://bsky.app/profile/bioconductor.bsky.social)
+        aria-label: Bluesky
+      - href: https://genomic.social/@bioconductor
+        icon: mastodon
+        aria-label: Mastodon
+      - href: https://www.linkedin.com/company/bioconductor
+        icon: linkedin
+        aria-label: LinkedIn
+      - href: https://chat.bioconductor.org
+        icon: chat-right-fill
+        aria-label: Zulip
+
+page-navigation: true
+back-to-top-navigation: false
+
+# R code runs only on your computer. The results are stored in _freeze/, which
+# must be committed, because Netlify renders the site without R. See README.md.
+execute:
+  freeze: auto
+
+format:
+  html:
+    theme: lux
+    css: styles.css
+    toc: true
+    grid:
+      sidebar-width: 0px
+      body-width: 1000px
+      margin-width: 250px

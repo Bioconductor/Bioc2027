@@ -1,0 +1,15 @@
+# Organizers
+
+::: {.callout-note appearance="simple"}
+The organizing committee of BioC2027 will be announced later.
+:::
+
+```{r}
+#| label: organizer_table
+#| results: asis
+#| warning: false
+#| message: false
+#| echo: false
+source(file.path("..", "R", "organizers.R"))
+create_organizer_table()
+```

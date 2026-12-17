@@ -1,0 +1,59 @@
+# Submissions
+
+## Call for abstracts
+
+::: {.callout-important icon=false}
+## **The call for abstracts is not open yet**
+
+**Important dates**
+
+- **To be announced**: Call for abstracts opens
+- **To be announced**: Call for abstracts closes
+- **To be announced**: Notification of abstract decisions
+- **June 14-16, 2027**: The BioC2027 conference
+
+<!-- When the call opens, add:
+[Submit your abstract here!](SUBMISSION_LINK){target="_blank"}
+-->
+:::
+
+## Submission types
+
+::: {.callout-note appearance="simple"}
+The submission types below follow previous Bioconductor conferences, and may
+change before the call for abstracts opens.
+:::
+
+### Short talk
+
+A 10-15 minute talk focused on a package, an application note, or current
+research. Presentations seeking collaboration or input from the community are
+encouraged.
+
+### Workshop
+
+A 1.5-2 hour hands-on interactive workshop illustrating the use of a software
+package or workflow, where participants are expected to have the time and
+opportunity to follow along and perform analyses themselves.
+
+### Poster
+
+A printed poster on a package, research idea, or other relevant topic, to be
+presented during a poster session.
+
+### Package demo
+
+An interactive demo during the poster session. Presenters use their own laptop
+to demonstrate a package, answer questions, and discuss design decisions. It is
+a drop-in experience rather than a scheduled talk.
+
+### Birds-of-a-feather
+
+A free-format, organizer-led interactive discussion on a topic relevant to the
+Bioconductor community.
+
+## Questions?
+
+Do not hesitate to contact the [organizers](organizers.qmd) at
+[workshop@bioconductor.org](mailto:workshop@bioconductor.org) if you have
+a question about an abstract submission.

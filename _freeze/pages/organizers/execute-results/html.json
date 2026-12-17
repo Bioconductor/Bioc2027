@@ -1,0 +1,15 @@
+{
+  "hash": "07012870590895e7eed8842053b40cae",
+  "result": {
+    "engine": "knitr",
+    "markdown": "# Organizers\n\n::: {.callout-note appearance=\"simple\"}\nThe organizing committee of BioC2027 will be announced later.\n:::\n\n<table class=\"organizers-table table table-borderless table\" style=\"width: auto !important; \">\n<tbody>\n  <tr>\n   <td style=\"text-align:left;\"> ![](../images/organizers/avatar.png){height=150 fig-alt=\"Photo of Organizer Name 1\"} </td>\n   <td style=\"text-align:left;\"> ![](../images/organizers/avatar.png){height=150 fig-alt=\"Photo of Organizer Name 2\"} </td>\n   <td style=\"text-align:left;\"> ![](../images/organizers/avatar.png){height=150 fig-alt=\"Photo of Organizer Name 3\"} </td>\n   <td style=\"text-align:left;\"> ![](../images/organizers/avatar.png){height=150 fig-alt=\"Photo of Organizer Name 4\"} </td>\n   <td style=\"text-align:left;\"> ![](../images/organizers/avatar.png){height=150 fig-alt=\"Photo of Organizer Name 5\"} </td>\n  </tr>\n  <tr>\n   <td style=\"text-align:left;\"> **Organizer Name 1**<br>*Chair* </td>\n   <td style=\"text-align:left;\"> **Organizer Name 2**<br>*Chair* </td>\n   <td style=\"text-align:left;\"> **Organizer Name 3**<br>*Scientific program* </td>\n   <td style=\"text-align:left;\"> **Organizer Name 4**<br>*Local organizer* </td>\n   <td style=\"text-align:left;\"> **Organizer Name 5**<br>*Communications* </td>\n  </tr>\n  <tr>\n   <td style=\"text-align:left;\"> ![](../images/organizers/avatar.png){height=150 fig-alt=\"Photo of Organizer Name 6\"} </td>\n   <td style=\"text-align:left;\">  </td>\n   <td style=\"text-align:left;\">  </td>\n   <td style=\"text-align:left;\">  </td>\n   <td style=\"text-align:left;\">  </td>\n  </tr>\n  <tr>\n   <td style=\"text-align:left;\"> **Organizer Name 6**<br>*Website* </td>\n   <td style=\"text-align:left;\">  </td>\n   <td style=\"text-align:left;\">  </td>\n   <td style=\"text-align:left;\">  </td>\n   <td style=\"text-align:left;\">  </td>\n  </tr>\n</tbody>\n</table>\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

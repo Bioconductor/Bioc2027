@@ -1,0 +1,39 @@
+# Registration
+
+::: {.callout-important icon=false}
+
+## Registration is not open yet
+
+More information and the registration opening date will be announced in January 2027.
+
+<!-- When registration opens, replace the text above with:
+<a class="btn btn-success rounded-pill" href="REGISTRATION_LINK">
+Register
+</a>
+-->
+:::
+
+The conference will be held in **Boston, MA**, on **June 14-16, 2027**.
+
+## Fees
+
+| Type                            | Early   | Regular |
+|:--------------------------------|:-------:|:-------:|
+|Student or postdoc               | **TBA** | **TBA** |
+|Faculty, staff, and government   | **TBA** | **TBA** |
+|Industry                         | **TBA** | **TBA** |
+
+What the registration fee includes will be announced together with the fees.
+
+## Cancellation policy
+
+To be announced.
+
+## Travel and accommodation
+
+Please consult the page on [travel information](travel-information.qmd).
+
+## Questions?
+
+For inquiries related to conference registration, please contact us at
+[workshop@bioconductor.org](mailto:workshop@bioconductor.org).

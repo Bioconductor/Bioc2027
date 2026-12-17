@@ -1,0 +1,46 @@
+# Pre-conference events
+
+::: {.callout-important icon=false}
+## **To be announced**
+
+Information about events organized around the main conference will be added here.
+:::
+
+<!-- Template for the event descriptions. Remove this comment when events are confirmed.
+
+## Fees
+
+| Type      |   Fee   |
+|:----------|:-------:|
+|Workshop   | **TBA** |
+|Hackathon  | **TBA** |
+
+## Event descriptions
+
+| Time        |                        |
+| ----------- | ---------------------- |
+| 09:00–10:30 | Workshop and hackathon |
+| 10:30–11:00 | Break                  |
+| 11:00–12:30 | Workshop and hackathon |
+| 12:30–13:30 | Lunch                  |
+| 13:30–15:00 | Workshop and hackathon |
+| 15:00–15:30 | Break                  |
+| 15:30–17:00 | Workshop and hackathon |
+
+### Workshop
+
+Title, description, prerequisites and instructors.
+
+### Hackathon
+
+Topics, leads, and how to propose a topic.
+
+## Venue and requirements
+
+-->
+
+## Questions?
+
+If you have any questions about the pre-conference events, do not hesitate to
+contact the [organizers](organizers.qmd) at
+[workshop@bioconductor.org](mailto:workshop@bioconductor.org).

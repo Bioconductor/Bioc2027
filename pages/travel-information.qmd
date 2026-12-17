@@ -1,0 +1,73 @@
+# Travel information
+
+## Conference venue
+
+The Bioconductor Conference 2027 will be held in **Boston, MA**. The venue will
+be announced later.
+
+<!-- When the venue is known, add its name and address, and zoom the map to it:
+open https://www.openstreetmap.org, find the venue, and copy the HTML from
+Share > HTML. -->
+
+<iframe
+  title="Map of Boston"
+  src="https://www.openstreetmap.org/export/embed.html?bbox=-71.130%2C42.325%2C-71.000%2C42.385&amp;layer=mapnik"
+  width="100%"
+  height="450"
+  style="border:0;">
+</iframe>
+
+::: {.callout-note title="Practical information"}
+
+- **Time zone:** Eastern Daylight Time (EDT, UTC-4).
+- **Power outlets:** 120 V, types A and B.
+- **Emergency number:** 911.
+- **Discussion channel:** Join the [Bioconductor Zulip](https://chat.bioconductor.org){target="_blank"}.
+- **Weather:** See the [National Weather Service forecast for Boston](https://www.weather.gov/box/){target="_blank"}.
+:::
+
+## How to travel to Boston
+
+### Boston Logan International Airport
+
+[Logan Airport (BOS)](https://www.massport.com/logan-airport){target="_blank"} is
+located close to downtown Boston. From the airport, you can take:
+
+- **Silver Line (SL1):** a bus from the airport terminals to South Station.
+- **Blue Line:** a subway line to downtown from the Airport station, which is
+connected to the terminals by a shuttle bus.
+- **Taxi or rideshare:** available at all terminals.
+
+See the [MBTA website](https://www.mbta.com/){target="_blank"} for timetables and fares.
+
+### Train
+
+[Amtrak](https://www.amtrak.com/){target="_blank"} trains on the Northeast
+Corridor, for example from New York City and Washington, DC, arrive at South
+Station and Back Bay. The Downeaster from Maine and New Hampshire arrives at
+North Station.
+
+### International travelers
+
+Please check the entry requirements well in advance, because visa processing may
+take a long time.
+
+- [U.S. visas](https://travel.state.gov/content/travel/en/us-visas.html){target="_blank"}  
+  U.S. Department of State
+
+- [Electronic System for Travel Authorization (ESTA)](https://esta.cbp.dhs.gov/){target="_blank"}  
+  For travelers from Visa Waiver Program countries
+
+## Local transportation
+
+Boston’s subway (the “T”), buses and commuter rail are operated by the
+[MBTA](https://www.mbta.com/){target="_blank"}. Central Boston is walkable, and
+[Bluebikes](https://bluebikes.com/){target="_blank"} is the public bike share system.
+
+## Accommodation
+
+Information about accommodation will be added after the venue is announced.
+
+## Tips about Boston
+
+See the [About Boston](about-boston.qmd) page.

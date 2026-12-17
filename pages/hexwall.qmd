@@ -1,0 +1,45 @@
+# Sticker hexwall
+
+::: {.callout-important icon=false}
+## **To be announced**
+
+Plans for a sticker hexwall at BioC2027 will be announced later.
+:::
+
+A hexwall is a visual display of Bioconductor package stickers, highlighting the
+diversity of the Bioconductor ecosystem.
+
+## Examples from EuroBioC2026
+
+These layouts were created by [Kevin Rue-Albrecht](https://kevinrue.github.io/){target="_blank"}
+for the [EuroBioC2026](https://eurobioc2026.bioconductor.org/pages/hexwall.html){target="_blank"}
+conference.
+
+:::: {.columns}
+
+::: {.column width="49%"}
+![](../images/hexwall/biochexwall-270-stickers-273-hex.png){fig-alt="Layout of the hexwall using the musical note design" fig-align="center" width=100%}
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="49%"}
+![](../images/hexwall/hexwall-270-stickers-341-hex.png){fig-alt="Layout of the hexwall using a hexagonal design" fig-align="center" width=100%}
+:::
+
+::::
+
+## How to get your sticker included
+
+If your package’s sticker is not yet in the
+[BiocStickers GitHub repository](https://github.com/Bioconductor/BiocStickers){target="_blank"},
+we encourage you to submit it. See an
+[example pull request](https://github.com/Bioconductor/BiocStickers/pull/210){target="_blank"}.
+
+Include in your pull request:
+
+- A PNG of your sticker (5 cm height, 300 dpi)
+- A `README.md` file with the package name and the sticker designer/maintainer
+- A line in the [main `README.md`](https://github.com/Bioconductor/BiocStickers/blob/devel/README.md){target="_blank"}
+to display your sticker

@@ -1,0 +1,13 @@
+# One entry per slide. image is required; link and caption are optional.
+# See "Change the carousel" in README.md for how to prepare images.
+- image: "images/carousel/BioconductorSticker1.png"
+  link: "https://bioconductor.org"
+  caption: "Where Software and Biology Connect"
+
+- image: "images/carousel/BioconductorSticker1.png"
+  link: "https://bioconductor.org"
+  caption: "Current developments within and beyond the Bioconductor project"
+
+- image: "images/carousel/BioconductorSticker1.png"
+  link: "https://bioconductor.org"
+  caption: "Workshops, keynote presentations, and more"

@@ -1,0 +1,13 @@
+day,time,type,title,authors,presenter,abstract,poster_nro
+Mon,11:00,short talk,Short talk title 1,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced. Click a title to expand or collapse its abstract.,
+Mon,11:15,short talk,Short talk title 2,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Mon,13:30,workshop,Room A: Workshop title 1,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Mon,13:30,workshop,Room B: Workshop title 2,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Tue,10:00,short talk,Short talk title 3,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Tue,11:00,short talk,Short talk title 4,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Tue,13:30,workshop,Room A: Workshop title 3,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Wed,10:00,short talk,Short talk title 5,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Wed,11:00,bof,Birds-of-a-feather topic 1,Organizer Name,Organizer Name,Description to be announced.,
+Wed,13:30,workshop,Room A: Workshop title 4,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,
+Mon,15:30,poster,Poster title 1,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,1
+Tue,15:30,poster,Poster title 2,"Presenter Name,Co-author Name",Presenter Name,Abstract to be announced.,2

@@ -1,0 +1,2 @@
+# Read by Quarto. Without a UTF-8 locale, R writes symbols as <U+2713>.
+LC_ALL=en_US.UTF-8

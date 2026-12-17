@@ -1,0 +1,9 @@
+/.quarto/
+/_site/
+**/*.quarto_ipynb
+.Rproj.user
+*.Rproj
+.Rhistory
+.RData
+.DS_Store
+.netlify

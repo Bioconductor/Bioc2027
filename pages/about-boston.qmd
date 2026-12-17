@@ -1,0 +1,30 @@
+# About Boston
+
+Boston, founded in 1630, is the capital of Massachusetts and one of the oldest
+cities in the United States. Together with Cambridge, on the other side of the
+Charles River, it is home to many universities, hospitals, and biotechnology
+companies, and is a major center of biomedical research.
+
+## What to do in Boston?
+
+- [Freedom Trail](https://www.thefreedomtrail.org/){target="_blank"}  
+  A 2.5-mile walking route that connects historic sites from Boston Common to
+  the Bunker Hill Monument
+
+- [Boston Harborwalk](https://www.bostonharborwalk.org/){target="_blank"}  
+  A public walkway along the waterfront
+
+- [Museum of Fine Arts](https://www.mfa.org/){target="_blank"}  
+  One of the largest art museums in the United States
+
+- [Isabella Stewart Gardner Museum](https://www.gardnermuseum.org/){target="_blank"}  
+  An art collection in a building with a courtyard garden
+
+- [Boston Public Market](https://bostonpublicmarket.org/){target="_blank"}  
+  An indoor market with food from New England
+
+See more tips from [Meet Boston](https://www.meetboston.com/){target="_blank"}!
+
+## Getting there
+
+See the [travel information](travel-information.qmd) page.

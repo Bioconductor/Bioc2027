@@ -1,0 +1,72 @@
+# Partnering with us
+
+```{r}
+#| label: sponsors
+#| results: asis
+#| echo: false
+#| warning: false
+#| message: false
+source("../R/sponsors.R")
+
+render_sponsors_by_level(
+    "../data/sponsors.csv",
+    heading = "h2"
+)
+```
+
+## About partnering with BioC2027
+
+[Bioconductor](https://bioconductor.org){target="_blank"} is a non-profit
+organization that supports one of the most widely used data analysis ecosystems
+in genomics. Software packages are contributed by more than 1,200 community
+developers worldwide, and are used by
+[researchers around the world](https://www.bioconductor.org/packages/stats/bioc/index.html){target="_blank"}.
+
+The Bioconductor Conference 2027 (BioC2027) will be held in Boston, MA, on
+June 14-16, 2027. We welcome bioinformaticians, method developers, practitioners
+incorporating Bioconductor into robust workflows, and researchers using these
+tools for biological and biomedical discovery, from both academia and industry.
+
+**Why partner with us?** Your brand will gain high **visibility**
+among leading bioinformatics researchers, software developers and end-users,
+positioning your company as a key contributor to open science and innovation.
+You can **showcase your technologies**, engage with our highly skilled and
+motivated community, and **recruit** top talent to your team.
+
+**Your support will help us provide a high-quality in-person event** and keep
+the conference affordable for students and other academic participants.
+
+## Partnership levels
+
+::: {.callout-note appearance="simple"}
+Partnership levels, prices and benefits are being finalized. The table below is
+a template.
+:::
+
+```{r}
+#| label: partnership_levels
+#| results: asis
+#| echo: false
+#| warning: false
+#| message: false
+library(kableExtra)
+df <- read.csv("../data/partners.csv", check.names = FALSE)
+df[df == "X"] <- "&#10003;"
+
+kbl(df, row.names = FALSE, escape = FALSE, align = c("r", rep("c", ncol(df) - 1))) |>
+    kable_material() |>
+    column_spec(1, width = "60%") |>
+    column_spec(2:5, width = "10%") |>
+    row_spec(seq(1, nrow(df), 2), background = "ghostwhite") |>
+    cat()
+```
+
+::: {.callout-tip appearance="simple"}
+
+The listed partnership levels are indicative. We are always open to discussion
+and happy to tailor a partnership to your company’s needs and budget.
+
+:::
+
+Interested in partnering with BioC2027? Please contact
+[sponsorship@bioconductor.org](mailto:sponsorship@bioconductor.org).

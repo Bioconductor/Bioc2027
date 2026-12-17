@@ -1,0 +1,42 @@
+# Sticker contest
+
+::: {.callout-important icon=false}
+## **To be announced**
+
+**Important dates**
+
+- **To be announced**: Call for stickers opens
+- **To be announced**: Call for stickers closes
+
+<!-- When the contest opens, add:
+[Submit your design here!](SUBMISSION_LINK){target="_blank"}
+-->
+
+:::
+
+## Sticker design guidelines
+
+::: {.callout-note appearance="simple"}
+These guidelines follow previous Bioconductor conferences. The contest rules and
+the prize will be announced when the contest opens.
+:::
+
+- The design should be relevant to the BioC2027 conference. Previous conference
+designs generally include a reference to the conference location.
+- The design should be hex-shaped. Examples can be seen in the
+[Bioconductor stickers repository](https://github.com/Bioconductor/BiocStickers#stickers-for-events){target="_blank"}.
+- The height of the final image should be 5 cm.
+- Designs are submitted in PDF or SVG format.
+- The winning sticker will be added to the
+[Bioconductor stickers repository](https://github.com/Bioconductor/BiocStickers){target="_blank"}
+and licensed under the CC0 1.0 Universal (CC0 1.0) Public Domain License.
+
+## Stickers from previous conferences
+
+<div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: center;">
+
+<a href="https://bioc2026.bioconductor.org" target="_blank">
+  <img src="../images/logos/BioC2026.png" alt="BioC2026 sticker" style="width: 150px;">
+</a>
+
+</div>

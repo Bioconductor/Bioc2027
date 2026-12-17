@@ -1,0 +1,108 @@
+---
+pagetitle: "Bioconductor Conference 2027"
+page-layout: custom
+section-divs: false
+editor: source
+sidebar: false
+search: false
+repo-actions: false
+description: |
+  The Bioconductor Conference 2027 (BioC2027) will take place on
+  June 14-16, 2027 in Boston, MA.
+image: images/logos/BioconductorSticker1.png
+toc: false
+---
+
+:::: {.columns .home-columns}
+
+::: {.column width="5%"}
+
+:::
+
+::: {.column width="43%"}
+
+![](images/logos/BioconductorSticker1.png){.home-sticker fig-alt="Bioconductor sticker"}
+
+## Bioconductor Conference 2027 {.home-title}
+
+<div style="clear: both;"></div>
+
+::: {.promo-banner .home-announcement}
+
+[June 14-16, 2027]{.home-date}  
+[Boston, MA]{.home-place}
+
+More information and the registration opening date will be announced in January 2027.
+
+:::
+
+:::
+
+::: {.column width="4%"}
+
+:::
+
+::: {.column width="43%"}
+::: {style="text-align:center;"}
+
+```{r}
+#| label: timer
+#| results: asis
+#| echo: false
+#| warning: false
+#| message: false
+source("R/timer.R")
+countdown_timer("2027-06-14 00:00:00", "2027-06-16 23:59:59")
+```
+
+**Important dates**
+:::
+
+- **January 2027**: More information and the registration opening date announced
+- <span class="deadline">June 14-16, 2027:</span> **The BioC2027 conference in Boston, MA!**
+
+<!--
+Add further dates here as they are decided. Strike out past dates, e.g.
+- ~~**Month day**: Call for abstracts opens~~
+-->
+
+:::
+
+::: {.column width="5%"}
+
+:::
+
+::::
+
+::: {.funding-statement}
+
+Funding for this conference was made possible (in part) by 1R13CA322631-01 from the National Cancer Institute and National Human Genome Research Institute (NHGRI). The views expressed in written conference materials or publications and by speakers and moderators do not necessarily reflect the official policies of the Department of Health and Human Services; nor does mention by trade names, commercial practices, or organizations imply endorsement by the U.S. Government.
+
+:::
+
+```{r}
+#| label: carousel
+#| warning: false
+#| echo: false
+source("R/carousel.R")
+carousel(
+    "gallery-carousel",
+    3000, # flip time in ms
+    yaml.load_file("data/carousel.yml")
+)
+```
+
+# Partnering with {.home-partners}
+
+```{r}
+#| label: sponsors
+#| results: asis
+#| echo: false
+#| warning: false
+#| message: false
+source("R/sponsors.R")
+render_sponsors_home(
+    "data/sponsors.csv",
+    ncol = 3
+)
+```

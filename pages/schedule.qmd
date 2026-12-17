@@ -1,0 +1,18 @@
+# Schedule
+
+::: {.callout-note appearance="simple"}
+This is a placeholder schedule. The program of BioC2027 will be announced later.
+All times are in Eastern Daylight Time (EDT, UTC-4).
+:::
+
+```{r}
+#| results: asis
+#| echo: false
+#| warning: false
+#| message: false
+source("../R/schedule.R")
+render_detailed_program(
+  program_csv = "../data/program.csv",
+  sessions_csv = "../data/sessions.csv"
+)
+```

@@ -1,0 +1,17 @@
+Package: BioC2027
+Title: BioC2027 Website
+Version: 0.0.1
+Description: Quarto site for the Bioconductor Conference 2027
+Depends: R (>= 4.3.0)
+Imports:
+    dplyr,
+    htmltools,
+    kableExtra,
+    knitr,
+    lubridate,
+    readr,
+    rmarkdown,
+    stringr,
+    yaml
+Suggests:
+    magick

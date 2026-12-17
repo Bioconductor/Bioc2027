@@ -1,0 +1,329 @@
+/* css styles */
+
+/* right-hand table of contents */
+.sidebar nav[role="doc-toc"] ul > li > a {
+    color: grey !important;
+}
+
+/* highlighting currently active entry */
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+    font-weight: bold;
+    background-color: #f3fae9;
+}
+
+b,strong {
+  font-weight: bold;
+  color: black;
+}
+
+.navbar-logo {
+  width: 100%;
+  max-height: 100%;
+  align-items: baseline;
+}
+
+.nav-link{
+  color:white !important;
+  text-color:white !important;
+}
+
+.navbar{
+  text-color: white;
+  background-image: linear-gradient(to right,white,#0087af,#18a603);
+}
+
+/* unfold hamburger menu on the right */
+.navbar-collapse {
+  text-align: right;
+}
+
+/* footer text-color & background */
+.nav-footer{
+  padding-top: 0rem;
+  padding-bottom: 0rem;
+  align-items: center;
+  color: black !important;
+  background-image: linear-gradient(to right,white,#ebf4f7,#0087af);
+}
+
+/* footer icons */
+.nav-footer li.nav-item a.nav-link{
+  color: black !important;
+}
+
+/* footer links */
+.nav-footer a:link{
+  color: black !important;
+}
+
+/* vertically center, from https://github.com/quarto-dev/quarto-cli/discussions/1386 */
+.v-center-container {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  height: 90%;
+}
+
+.deadline {
+  color: #d73027;
+  font-size: 1.15em;
+  font-weight: 600;
+}
+
+img.speaker {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.sponsor-link { display: block; text-align: center; }
+
+.sponsor-logo{
+  display:block;
+  margin:0 auto;
+  max-height:200px;
+  padding:0.5rem;
+  width:auto;
+  height:auto;
+
+  max-width:100%;
+}
+
+
+.sponsor-name {
+  margin-top: 0.6rem;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+details.schedule-details {
+  margin: 0;
+}
+
+details.schedule-details summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 1em;
+  line-height: 1.45;
+
+  display: block;              /* IMPORTANT */
+  position: relative;          /* for absolute arrow */
+  padding-right: 1.8rem;       /* space for arrow */
+}
+
+details.schedule-details summary::-webkit-details-marker {
+  display: none;
+}
+
+details.schedule-details summary::marker {
+  content: "";
+}
+
+/* RIGHT-ALIGNED CHEVRON */
+details.schedule-details summary::after {
+  content: "›";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.3em;
+  color: #8a8a8a;
+}
+
+/* OPEN STATE */
+details.schedule-details[open] summary::after {
+  content: "⌄";
+}
+
+/* Card styling */
+.instructor-card {
+  background: white;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.instructor-card {
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+.instructor-card h3 {
+  font-size: 1rem;
+  margin: 0.25rem 0 0.3rem 0;
+
+  /* key fixes */
+  line-height: 1.2;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.instructor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+/* Image consistency trick */
+.instructor-img-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* square looks better for compact grids */
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.instructor-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.instructor-card {
+  background: white;
+  border-radius: 12px;
+  padding: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.instructor-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.instructor-bio {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+.promo-banner {
+  background: linear-gradient(135deg, #0087af, #18a603);
+  color: white;
+  padding: 1.2rem 1.5rem;
+  border-radius: 14px;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.promo-banner h2,
+.promo-banner h3 {
+  color: white;
+  margin-top: 0;
+}
+
+.promo-banner a {
+  color: white;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.stat {
+  text-align: center;
+  padding: 0.75rem 0.5rem;
+}
+
+.value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+  color: white;
+  text-shadow:
+    0 1px 2px rgba(0,0,0,.35),
+    0 2px 6px rgba(0,0,0,.15);
+}
+
+.label {
+  margin-top: 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  color: black;
+}
+
+/* front page */
+.home-sticker {
+  width: 25%;
+  float: left;
+  margin: 1.2rem 1.2rem 1rem 5px;
+}
+
+h2.home-title {
+  border-bottom: none;
+  margin-top: 3.5rem;
+}
+
+.home-announcement {
+  margin-top: 1rem;
+}
+
+.home-announcement p {
+  margin-bottom: 0.6rem;
+}
+
+.home-date,
+.home-place {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.home-date {
+  font-size: 1.9rem;
+}
+
+.home-place {
+  font-size: 1.4rem;
+}
+
+.funding-statement {
+  width: 90%;
+  margin: 1.5rem auto 2.5rem auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+h1.home-partners {
+  margin: 2.5rem 5% 1.5rem 5%;
+}
+
+.carousel-text {
+  margin: 1rem 15% 2.5rem 15%;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* stack the two parts of the front page on phones */
+@media (max-width: 767px) {
+  .home-columns > .column {
+    width: 100% !important;
+    padding: 0 5%;
+  }
+}
+
+/* schedule and partnership tables */
+table.lightable-material {
+  width: 100%;
+}
+
+table.lightable-material th,
+table.lightable-material td {
+  padding: 0.3rem 0.6rem;
+}
