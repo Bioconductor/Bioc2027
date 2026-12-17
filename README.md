@@ -3,7 +3,7 @@
 Website of the Bioconductor Conference 2027 (June 14-16, 2027, Boston, MA).
 
 The site is built with [Quarto](https://quarto.org) and R, and hosted on
-[Netlify](https://www.netlify.com). The layout comes from
+[GitHub Pages](https://bioconductor.github.io/Bioc2027/). The layout comes from
 [EuroBioC2026](https://github.com/Bioconductor/EuroBioC2026).
 
 ## Run the website locally
@@ -37,9 +37,9 @@ The site is built with [Quarto](https://quarto.org) and R, and hosted on
 
 ## Before you commit: update `_freeze`
 
-Netlify cannot run R. R code runs on your computer, its results are saved in
-`_freeze/`, and Netlify builds the site from them. If you changed anything in
-`data/` or `R/`, or a page with R code, run:
+The GitHub Pages workflow does not run R. R code runs on your computer, its
+results are saved in `_freeze/`, and the workflow builds the site from them. If
+you changed anything in `data/` or `R/`, or a page with R code, run:
 
 ```shell
 rm -rf _freeze && quarto render
@@ -109,24 +109,14 @@ Then list the images in `data/carousel.yml`.
 1. Add a `.qmd` file to `pages/`.
 2. Add it to the menu in `_quarto.yml`.
 
-## Deploy on Netlify
+## Deploy on GitHub Pages
 
-The settings are in `netlify.toml`, so nothing needs to be configured by hand.
+The workflow in `.github/workflows/deploy.yml` renders and deploys the site on
+every push to `devel`. GitHub Pages is configured to deploy with GitHub Actions.
+The published site is at <https://bioconductor.github.io/Bioc2027/>.
 
-1. In Netlify, choose **Add new site > Import an existing project**, and select this
-   repository.
-2. Set the production branch to `devel`, and deploy.
-3. For the address `bioc2027.bioconductor.org`, add it under **Domain management**, and
-   ask the Bioconductor core team to point the subdomain to the Netlify site.
-
-After that, every push to `devel` updates the website, and every pull request gets a
-preview.
-
-If a deploy fails with `Unable to locate an installed version of R`, a page with R code
-was changed without updating `_freeze/`. See
-[Before you commit](#before-you-commit-update-_freeze).
-
-To use another Quarto version, change `QUARTO_VERSION` in `netlify.toml`.
+To deploy manually, open **Actions > Deploy to GitHub Pages > Run workflow**.
+The existing `bioc2027.bioconductor.org` Netlify deployment is not changed.
 
 ## Placeholders to replace
 

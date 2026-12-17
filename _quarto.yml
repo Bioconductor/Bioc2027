@@ -7,7 +7,7 @@ website:
   open-graph: true
   favicon: images/logos/BioconductorSticker1.png
   image: images/logos/BioconductorSticker1.png
-  site-url: https://bioc2027.bioconductor.org/
+  site-url: https://bioconductor.github.io/Bioc2027/
   description: "Bioconductor Conference 2027, June 14-16, 2027, Boston, MA"
   navbar:
     toggle-position: right
@@ -33,7 +33,7 @@ website:
           - href: pages/code-of-conduct.qmd
   page-footer:
     left: |
-      [![](/images/logos/bioconductor.svg){fig-alt="Bioconductor" height=35px}](https://bioconductor.org){target="_blank"}
+      [![](/Bioc2027/images/logos/bioconductor.svg){fig-alt="Bioconductor" height=35px}](https://bioconductor.org){target="_blank"}
     center: |
       Copyright &copy; 2027 Bioconductor
       <br>[workshop@bioconductor.org](mailto:workshop@bioconductor.org)
@@ -44,7 +44,7 @@ website:
         aria-label: GitHub
       - href: https://bsky.app/profile/bioconductor.bsky.social
         text: |
-          [![](/images/logos/bluesky.png){fig-alt="Bluesky" height=15px}
+          [![](/Bioc2027/images/logos/bluesky.png){fig-alt="Bluesky" height=15px}
           ](https://bsky.app/profile/bioconductor.bsky.social)
         aria-label: Bluesky
       - href: https://genomic.social/@bioconductor
@@ -61,7 +61,8 @@ page-navigation: true
 back-to-top-navigation: false
 
 # R code runs only on your computer. The results are stored in _freeze/, which
-# must be committed, because Netlify renders the site without R. See README.md.
+# must be committed because the GitHub Pages workflow renders the site without R.
+# See README.md.
 execute:
   freeze: auto
 
