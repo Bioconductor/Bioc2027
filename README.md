@@ -2,8 +2,8 @@
 
 Website of the Bioconductor Conference 2027 (June 14-16, 2027, Boston, MA).
 
-The site is built with [Quarto](https://quarto.org) and R, and hosted on
-[GitHub Pages](https://bioconductor.github.io/Bioc2027/). The layout comes from
+The site is built with [Quarto](https://quarto.org) and R, hosted on GitHub Pages,
+and published at <https://bioc2027.bioconductor.org/>. The layout comes from
 [EuroBioC2026](https://github.com/Bioconductor/EuroBioC2026).
 
 ## Run the website locally
@@ -113,10 +113,20 @@ Then list the images in `data/carousel.yml`.
 
 The workflow in `.github/workflows/deploy.yml` renders and deploys the site on
 every push to `devel`. GitHub Pages is configured to deploy with GitHub Actions.
-The published site is at <https://bioconductor.github.io/Bioc2027/>.
+The published site is at <https://bioc2027.bioconductor.org/>, and
+<https://bioconductor.github.io/Bioc2027/> redirects there.
 
 To deploy manually, open **Actions > Deploy to GitHub Pages > Run workflow**.
-The existing `bioc2027.bioconductor.org` Netlify deployment is not changed.
+
+The domain has two parts, and both are needed:
+
+- **Settings > Pages > Custom domain** of this repository is `bioc2027.bioconductor.org`.
+  No `CNAME` file is needed, because the site is deployed by the workflow.
+- The DNS record `bioc2027` (CNAME to `bioconductor.github.io.`) is in
+  `zones/bioconductor.org.yaml` of [Bioconductor/dns](https://github.com/Bioconductor/dns).
+
+Image and link paths that start with `/` (for example `/images/logos/bioconductor.svg`)
+work at both addresses. Do not add `/Bioc2027/` to them.
 
 ## Placeholders to replace
 

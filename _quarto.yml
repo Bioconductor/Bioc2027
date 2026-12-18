@@ -7,7 +7,7 @@ website:
   open-graph: true
   favicon: images/logos/BioconductorSticker1.png
   image: images/logos/BioconductorSticker1.png
-  site-url: https://bioconductor.github.io/Bioc2027/
+  site-url: https://bioc2027.bioconductor.org/
   description: "Bioconductor Conference 2027, June 14-16, 2027, Boston, MA"
   navbar:
     toggle-position: right
@@ -33,7 +33,7 @@ website:
           - href: pages/code-of-conduct.qmd
   page-footer:
     left: |
-      [![](/Bioc2027/images/logos/bioconductor.svg){fig-alt="Bioconductor" height=35px}](https://bioconductor.org){target="_blank"}
+      [![](/images/logos/bioconductor.svg){fig-alt="Bioconductor" height=35px}](https://bioconductor.org){target="_blank"}
     center: |
       Copyright &copy; 2027 Bioconductor
       <br>[workshop@bioconductor.org](mailto:workshop@bioconductor.org)
@@ -44,7 +44,7 @@ website:
         aria-label: GitHub
       - href: https://bsky.app/profile/bioconductor.bsky.social
         text: |
-          [![](/Bioc2027/images/logos/bluesky.png){fig-alt="Bluesky" height=15px}
+          [![](/images/logos/bluesky.png){fig-alt="Bluesky" height=15px}
           ](https://bsky.app/profile/bioconductor.bsky.social)
         aria-label: Bluesky
       - href: https://genomic.social/@bioconductor
